@@ -1,0 +1,29 @@
+# =============================================================================
+# Module      : .gitignore
+# Description : Fichiers exclus du dépôt read-for-me-suite/thermometer
+#               (firmware ThermoWifi, projet PlatformIO pour ESP32).
+#               Seules les sources sont versionnées : tout ce que PlatformIO
+#               ou VS Code régénère sur chaque poste est exclu.
+# Projet      : Read For Me - machine à lire multifonction open source
+# __version__ = "2026.4.2"
+# __date__    = "2026-12-01"
+# =============================================================================
+
+# --- PlatformIO ---
+# Dossier de compilation et bibliothèques téléchargées (OneWire,
+# DallasTemperature) : recréés automatiquement par « pio run ».
+.pio/
+
+# --- VS Code ---
+# Réglages propres à chaque poste (chemins locaux, extension PlatformIO).
+.vscode/
+
+# --- Fichiers système ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Divers ---
+*.bak
+*.tmp
+*.zip
